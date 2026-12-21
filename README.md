@@ -1,4 +1,4 @@
-# Android Smart Agriculture IoT Simulation (OPPO A6 / Android 16)
+# Android Smart Agriculture IoT Simulation
 
 This project runs a virtual smart farm on an Android phone using Termux, Python,
 Flask and a local Mosquitto MQTT broker. It does not require ESP32 hardware,
