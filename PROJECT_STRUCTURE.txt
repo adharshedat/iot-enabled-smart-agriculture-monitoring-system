@@ -1,0 +1,6 @@
+android_smart_agriculture/
+|-- app.py
+|-- requirements.txt
+|-- mosquitto.conf
+|-- README.md
+|-- PROJECT_STRUCTURE.txt
